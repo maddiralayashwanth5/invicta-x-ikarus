@@ -7,12 +7,10 @@ const committeeMembers = {
     { name: 'Mr. M. Ratna Chary', role: 'Faculty Coordinator', dept: 'Head-DSA NSS-PO', email: 'ratna.chary@kgrcet.ac.in' },
   ],
   students: [
-    { name: 'Arjun Reddy', role: 'Overall Coordinator', year: 'Final Year CSE', email: 'arjun@student.kgrcet.ac.in' },
-    { name: 'Sneha Patel', role: 'Technical Head - IKARUS', year: 'Final Year IT', email: 'sneha@student.kgrcet.ac.in' },
-    { name: 'Rohan Kumar', role: 'Cultural Head - INVICTA', year: 'Final Year ECE', email: 'rohan@student.kgrcet.ac.in' },
-    { name: 'Ananya Singh', role: 'Marketing Head', year: 'Third Year CSE', email: 'ananya@student.kgrcet.ac.in' },
-    { name: 'Vikram Mehta', role: 'Sponsorship Head', year: 'Final Year ME', email: 'vikram@student.kgrcet.ac.in' },
-    { name: 'Priya Desai', role: 'Public Relations', year: 'Third Year IT', email: 'priya.d@student.kgrcet.ac.in' },
+    { name: 'B. Lohith Reddy', role: 'Technical Secretary' },
+    { name: 'M. Prince', role: 'Cultural Secretary' },
+    { name: 'K. Pankaj', role: 'Cultural Secretary' },
+    { name: 'P. Chandra Koushik Goud', role: 'Sports Secretary' },
   ],
 };
 
@@ -85,7 +83,6 @@ export function CommitteePage() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-[#B8B8B8] mb-2">{member.role}</p>
-                  <p className="text-[#B8B8B8] text-sm">{member.year}</p>
                 </CardContent>
               </Card>
             ))}

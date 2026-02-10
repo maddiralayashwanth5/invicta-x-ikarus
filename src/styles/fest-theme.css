@@ -1,0 +1,231 @@
+/* IKARUS × INVICTA 2026 - Color Palette */
+:root {
+  /* Background Colors */
+  --bg-primary: #000000;
+  --bg-secondary: #0E0E12;
+  --bg-surface: #14141A;
+  
+  /* Text Colors */
+  --text-primary: #F2F2F2;
+  --text-secondary: #B8B8B8;
+  
+  /* Brand Colors */
+  --color-purple: #7B3FA1;
+  --color-gold: #F4B01E;
+  
+  /* Neon Glow Effects - Subtle 4-8px */
+  --glow-purple: 0 0 6px rgba(123, 63, 161, 0.6);
+  --glow-gold: 0 0 6px rgba(244, 176, 30, 0.6);
+  --glow-purple-strong: 0 0 8px rgba(123, 63, 161, 0.8);
+  --glow-gold-strong: 0 0 8px rgba(244, 176, 30, 0.8);
+}
+
+/* Base Styles */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Background Utilities */
+.bg-primary { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.bg-surface { background-color: var(--bg-surface); }
+
+/* Text Utilities */
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+
+/* ========================================
+   LOGO RESPONSIVE UTILITIES
+   ======================================== */
+
+/* Hero Logo - Combined IKARUS × INVICTA (4:1 ratio) */
+.logo-hero {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 4 / 1;
+  object-fit: contain;
+}
+
+/* Individual Event Logo (3:1 ratio) */
+.logo-event {
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: contain;
+}
+
+/* Navigation Logo (3:1 ratio) */
+.logo-nav {
+  width: 150px;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: contain;
+}
+
+/* Card Header Logo (2.5:1 ratio) */
+.logo-card {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Square Icon/Badge (1:1 ratio) */
+.logo-icon {
+  width: 80px;
+  height: 80px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+/* ========================================
+   RESPONSIVE BREAKPOINTS FOR LOGOS
+   ======================================== */
+
+/* Tablet (max-width: 768px) */
+@media (max-width: 768px) {
+  .logo-hero {
+    max-width: 300px;
+  }
+  .logo-event {
+    max-width: 720px;
+  }
+  .logo-nav {
+    width: 120px;
+  }
+  .logo-card {
+    max-width: 100%;
+  }
+  .logo-icon {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .logo-hero {
+    max-width: 200px;
+  }
+  .logo-event {
+    max-width: 480px;
+  }
+  .logo-nav {
+    width: 100px;
+  }
+  .logo-card {
+    max-width: 100%;
+  }
+  .logo-icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Logo Container - Centers and constrains logos */
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logo with glow effect on hover */
+.logo-glow:hover {
+  filter: drop-shadow(0 0 12px var(--color-purple)) drop-shadow(0 0 20px rgba(123, 63, 161, 0.5));
+  transition: filter 0.3s ease;
+}
+
+.logo-glow-gold:hover {
+  filter: drop-shadow(0 0 8px var(--color-gold));
+  transition: filter 0.3s ease;
+}
+
+/* Floating animation for hero side images */
+@keyframes float-left {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-20px) translateX(10px);
+  }
+}
+
+@keyframes float-right {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-20px) translateX(-10px);
+  }
+}
+
+.floating-purple {
+  animation: float-left 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 20px rgba(123, 63, 161, 0.6));
+}
+
+.floating-orange {
+  animation: float-right 4s ease-in-out infinite;
+  animation-delay: 0.5s;
+  filter: drop-shadow(0 0 20px rgba(244, 176, 30, 0.6));
+}
+
+/* Neon Effects - Accent Only */
+.neon-outline-purple:hover {
+  box-shadow: var(--glow-purple);
+  outline: 1px solid var(--color-purple);
+}
+
+.neon-outline-gold:hover {
+  box-shadow: var(--glow-gold);
+  outline: 1px solid var(--color-gold);
+}
+
+.neon-glow-purple {
+  box-shadow: var(--glow-purple-strong);
+}
+
+.neon-glow-gold {
+  box-shadow: var(--glow-gold-strong);
+}
+
+.neon-text-purple {
+  text-shadow: var(--glow-purple);
+}
+
+.neon-text-gold {
+  text-shadow: var(--glow-gold);
+}
+
+/* Active States */
+.active-purple {
+  border-color: var(--color-purple);
+  box-shadow: var(--glow-purple);
+}
+
+.active-gold {
+  border-color: var(--color-gold);
+  box-shadow: var(--glow-gold);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-purple);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}
